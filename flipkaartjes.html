@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>120 Flipkaartjes voor Kailani ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0710;--bg2:#0f0a14;--pink:#ff5c9a;--pink2:#ffb1cc;--pink3:#ff8fb4;
+  --white:#fff8fb;--muted:#b9aab2;--line:rgba(255,150,190,.14);
+  --gold:#ffcd85;--gold2:#ffe0b3;--gold-line:rgba(255,205,133,.2);
+  --plum:#1a0f1c;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:Poppins,sans-serif;overflow-x:hidden;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 0%,rgba(255,61,137,.13),transparent 35%),radial-gradient(circle at 90% 80%,rgba(255,61,137,.08),transparent 30%);z-index:-3}
+
+.ambient{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.ambient .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.32;mix-blend-mode:screen}
+.b1{width:46vw;height:46vw;left:-12vw;top:-10vw;background:radial-gradient(circle,#ff5c9a,transparent 70%);animation:driftA 26s ease-in-out infinite alternate}
+.b2{width:38vw;height:38vw;right:-10vw;top:35vh;background:radial-gradient(circle,#ffcd85,transparent 70%);animation:driftB 32s ease-in-out infinite alternate}
+.b3{width:34vw;height:34vw;left:20vw;bottom:-14vw;background:radial-gradient(circle,#c65cff,transparent 70%);opacity:.2;animation:driftC 22s ease-in-out infinite alternate}
+@keyframes driftA{from{transform:translate(0,0) scale(1)}to{transform:translate(8vw,10vh) scale(1.15)}}
+@keyframes driftB{from{transform:translate(0,0) scale(1)}to{transform:translate(-10vw,-6vh) scale(.9)}}
+@keyframes driftC{from{transform:translate(0,0) scale(1)}to{transform:translate(6vw,-8vh) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.b1,.b2,.b3{animation:none}*{animation-duration:.001s!important;transition-duration:.001s!important}}
+
+.heart{position:fixed;top:-30px;color:var(--pink);pointer-events:none;z-index:5;animation:fall linear forwards;text-shadow:0 0 12px rgba(255,92,154,.55)}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+
+header.hero{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 6vw 40px;position:relative}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;color:var(--pink2);font-size:11px;font-weight:600;margin-bottom:18px}
+h1{font-family:"Cormorant Garamond";font-weight:500;line-height:.95;font-size:clamp(46px,9vw,88px);letter-spacing:-3px}
+h1 em{color:var(--pink);font-style:italic}
+.hero-text{max-width:600px;margin:24px auto 0;color:var(--muted);line-height:1.9;font-size:15px}
+.counter{margin-top:28px;font-family:"Cormorant Garamond";font-size:20px;color:var(--gold2);letter-spacing:.5px}
+.counter strong{color:var(--pink2)}
+
+.controls{position:sticky;top:0;z-index:30;background:rgba(9,6,14,.72);backdrop-filter:blur(18px) saturate(1.3);-webkit-backdrop-filter:blur(18px) saturate(1.3);border-bottom:1px solid var(--line);padding:16px 6vw}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:1200px;margin:0 auto}
+.chip{border:1px solid var(--line);background:rgba(255,92,154,.06);color:var(--muted);padding:8px 16px;border-radius:100px;font-size:12px;letter-spacing:.3px;cursor:pointer;transition:.25s;white-space:nowrap}
+.chip:hover{border-color:rgba(255,92,154,.5);color:var(--white)}
+.chip.active{background:var(--pink);border-color:var(--pink);color:#fff}
+
+main{max-width:1300px;margin:0 auto;padding:56px 6vw 100px;position:relative}
+.cat-heading{font-family:"Cormorant Garamond";font-size:clamp(30px,4vw,44px);color:var(--pink2);text-align:center;margin:70px 0 34px;letter-spacing:-1px}
+.cat-heading:first-of-type{margin-top:0}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{perspective:1400px;height:210px;cursor:pointer}
+.card-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card.flipped .card-inner{transform:rotateY(180deg)}
+.card.flipped .card-face.front{box-shadow:none}
+.card-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid rgba(255,255,255,.08)}
+.card-face.front{background:rgba(9,6,14,.55);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.card-face.back{background:linear-gradient(160deg,rgba(255,92,154,.16),rgba(255,205,133,.08));border-color:rgba(255,92,154,.35);transform:rotateY(180deg)}
+.card-num{position:absolute;top:12px;left:14px;font-size:10px;letter-spacing:2px;color:var(--pink3);opacity:.6}
+.card-face.front p{font-family:"Cormorant Garamond";font-size:19px;line-height:1.4;color:var(--white)}
+.card-face.back p{font-family:"Cormorant Garamond";font-size:18px;line-height:1.4;color:var(--pink2);font-style:italic}
+.tap-hint{position:absolute;bottom:12px;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:#7d6d75}
+.card:hover .card-inner{transform:translateY(-5px) rotateY(0)}
+.card.flipped:hover .card-inner{transform:translateY(-5px) rotateY(180deg)}
+
+.tools{display:flex;justify-content:center;gap:12px;margin:10px 0 0;flex-wrap:wrap}
+.tool-btn{border:1px solid rgba(255,154,192,.4);background:rgba(255,92,154,.08);color:white;padding:12px 22px;border-radius:100px;font-size:12px;letter-spacing:1px;cursor:pointer;transition:.3s}
+.tool-btn:hover{background:var(--pink);transform:translateY(-3px);box-shadow:0 12px 35px rgba(255,70,140,.22)}
+
+footer{text-align:center;border-top:1px solid var(--line);padding:34px;color:#695a62;font-size:10px;letter-spacing:1px}
+footer span{color:var(--pink)}
+
+@media(max-width:600px){
+  .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .card{height:180px}
+  .card-face.front p{font-size:16px}
+  .card-face.back p{font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<div id="hearts" aria-hidden="true"></div>
+
+<header class="hero">
+  <p class="eyebrow">speciaal voor jou, Kailani</p>
+  <h1>120 <em>kleine</em><br>liefdesbriefjes</h1>
+  <p class="hero-text">Tik op een kaartje om het om te draaien. Elk kaartje is een vraag met een klein stukje van hoe ik over jou denk erachter.</p>
+  <p class="counter">Geopend: <strong id="openedCount">0</strong> / 120</p>
+</header>
+
+<div class="controls">
+  <div class="filters" id="filters"></div>
+</div>
+
+<main id="main"></main>
+
+<div class="tools">
+  <button class="tool-btn" id="flipAllBtn">Draai alles om ↻</button>
+  <button class="tool-btn" id="resetBtn">Alles terug ↺</button>
+  <button class="tool-btn" id="randomBtn">Verras me ✦</button>
+</div>
+
+<footer>gemaakt met <span>♥</span> voor Kailani</footer>
+
+<script>
+const CARDS = [
+{c:"Liefde & gevoelens",e:"❤️",f:"Weet je hoeveel je voor me betekent?",b:"Meer dan ik ooit volledig in woorden zou kunnen uitleggen. ❤️"},
+{c:"Liefde & gevoelens",e:"❤️",f:"Waarom ben jij zo speciaal voor mij?",b:"Omdat jij op een manier bij mijn hart komt die niemand anders kan."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Wat voel ik als ik aan jou denk?",b:"Een combinatie van liefde, warmte, geluk en een gigantische glimlach."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Hou ik van je?",b:"Ja. Niet een beetje. Echt ontzettend veel."},
+{c:"Liefde & gevoelens",e:"❤️",f:'Wat betekent "jij" voor mij?',b:"Iemand die ik nooit zomaar uit mijn leven zou willen verliezen."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Wat maakt me het gelukkigst?",b:"Weten dat jij er bent."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Zou ik voor je kiezen?",b:"Iedere keer opnieuw."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Wat gebeurt er als jij lacht?",b:"Dan kan ik bijna niet anders dan zelf ook lachen."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Wat is mijn favoriete gevoel?",b:"Het gevoel dat jij heel veel om me geeft."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Wat maakt jou anders dan anderen?",b:"Jij bent gewoon... jij. En precies dat is wat ik zo geweldig vind."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Kun je ooit te belangrijk voor me worden?",b:"Ik denk niet dat zoiets bestaat."},
+{c:"Liefde & gevoelens",e:"❤️",f:"Eén ding dat ik zeker weet?",b:"Dat ik van jou hou."},
+
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik het leukste aan jou?",b:"Dat je zoveel kanten hebt en toch altijd jezelf blijft."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik mooi aan jou?",b:"Meer dingen dan ik in één kaartje kwijt kan."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik leuk aan je persoonlijkheid?",b:"Dat je op jouw eigen manier bijzonder bent."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat bewonder ik aan jou?",b:"Hoeveel je om mensen kunt geven."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat maakt je aantrekkelijk?",b:"Niet alleen hoe je eruitziet, maar vooral wie je bent."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat maakt je schattig?",b:"Waarschijnlijk ongeveer alles wat je doet zonder dat je het doorhebt."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat is iets aan jou waar ik nooit genoeg van krijg?",b:"Jijzelf."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik leuk aan je stem?",b:"Dat ik meteen weet dat jij het bent en er automatisch blij van word."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik leuk aan jouw lach?",b:"Dat hij onmogelijk te negeren is."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik leuk aan jouw ogen?",b:"Dat ik er veel te lang naar kan blijven kijken."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Wat vind ik leuk aan jouw manier van praten?",b:"Dat zelfs gewone gesprekken met jou bijzonder kunnen voelen."},
+{c:"Wat ik leuk vind aan jou",e:"🥰",f:"Waarom kan ik jou zo moeilijk weerstaan?",b:"Omdat jij jij bent. Dat is eigenlijk al genoeg."},
+
+{c:"Kleine dingen",e:"💭",f:"Weet je wat ik stiekem geweldig vind?",b:"De kleine dingen die jij doet zonder erbij na te denken."},
+{c:"Kleine dingen",e:"💭",f:"Wat is iets kleins dat groot voelt?",b:"Wanneer je laat merken dat je aan me denkt."},
+{c:"Kleine dingen",e:"💭",f:"Wat kan mijn dag meteen beter maken?",b:"Een berichtje van jou."},
+{c:"Kleine dingen",e:"💭",f:"Wat is één van mijn favoriete notificaties?",b:"Jouw naam op mijn scherm. ❤️"},
+{c:"Kleine dingen",e:"💭",f:"Wat vind ik leuker: een lang gesprek of een kort berichtje van jou?",b:"Alles van jou telt."},
+{c:"Kleine dingen",e:"💭",f:'Wat betekent een simpel "welterusten" van jou?',b:"Veel meer dan je waarschijnlijk denkt."},
+{c:"Kleine dingen",e:"💭",f:'Wat betekent een "goedemorgen" van jou?',b:"Een heel fijne manier om mijn dag te beginnen."},
+{c:"Kleine dingen",e:"💭",f:"Wat is een klein moment dat ik waardeer?",b:"Wanneer jij gewoon even laat weten dat je er bent."},
+{c:"Kleine dingen",e:"💭",f:"Wat is iets wat jij waarschijnlijk normaal vindt?",b:"Iets wat voor mij soms ontzettend veel betekent."},
+{c:"Kleine dingen",e:"💭",f:"Wat maakt gewone dagen bijzonder?",b:"Dat jij er onderdeel van bent."},
+
+{c:"Voor moeilijke dagen",e:"🫶",f:"Heb je vandaag een slechte dag?",b:"Kom hier. Je hoeft niet altijd sterk te zijn. ❤️"},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Voel je je even niet goed genoeg?",b:"Voor mij ben je meer dan genoeg."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Twijfel je aan jezelf?",b:"Ik hoop dat je jezelf ooit kunt zien zoals ik jou zie."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Voelt alles even te veel?",b:"Je hoeft niet alles vandaag op te lossen."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Mag je huilen?",b:"Altijd. Je hoeft je emoties bij mij nooit te verbergen."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Ben je moe?",b:"Rust maar. Je hoeft niet altijd door te blijven gaan."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Voel je je alleen?",b:"Vergeet nooit dat er iemand is die ontzettend veel om je geeft."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Denk je dat niemand je begrijpt?",b:"Misschien begrijp ik niet altijd alles, maar ik wil altijd naar je luisteren."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Heb je even een knuffel nodig?",b:"Beschouw dit kaartje als een digitale knuffel. 🫂"},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Gaat het even niet?",b:"Dat is oké. Je hoeft niet altijd oké te zijn."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Ben je vergeten hoe bijzonder je bent?",b:"Dan is dit je herinnering: jij bent ontzettend bijzonder voor mij."},
+{c:"Voor moeilijke dagen",e:"🫶",f:"Kun je vandaag even niets?",b:"Dan doen we even niets. Dat mag ook."},
+
+{c:"Wanneer je me mist",e:"🌙",f:"Mis je me?",b:"Dan moet je weten dat de kans groot is dat ik jou ook mis."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat zou ik nu willen?",b:"Jou naast me hebben."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat zou ik doen als je nu voor me stond?",b:"Je waarschijnlijk eerst heel stevig knuffelen."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat mis ik als jij er niet bent?",b:"Jou. Je aanwezigheid. Je energie. Alles."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat zou ik je nu willen zeggen?",b:"Kom snel weer bij me. ❤️"},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat maakt afstand vervelend?",b:"Dat ik je niet zomaar even kan vasthouden."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat zou ik willen bewaren?",b:"Elk moment waarop jij dichtbij me bent."},
+{c:"Wanneer je me mist",e:"🌙",f:"Wat zou ik nu met je willen doen?",b:"Gewoon samen zijn. Geen bijzondere reden nodig."},
+
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Even een herinnering...",b:"Ik hou van je."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Nog een herinnering...",b:"Jij bent belangrijk voor me."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"En nog eentje...",b:"Je hoeft nooit te twijfelen of ik om je geef."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat hoop ik dat je nooit vergeet?",b:"Hoeveel je voor me betekent."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat wil ik dat je weet?",b:"Dat ik er niet alleen wil zijn tijdens de goede momenten."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wanneer hou ik van je?",b:"Niet alleen wanneer alles goed gaat, maar ook tijdens de slechte momenten."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat wil ik je geven?",b:"Een plek waar je jezelf kunt zijn."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat wil ik voor je zijn?",b:"Iemand bij wie je je veilig en geliefd kunt voelen."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat wil ik nooit doen?",b:"Je het gevoel geven dat je er alleen voor staat."},
+{c:"Dingen die ik je wil zeggen",e:"💌",f:"Wat verdien jij?",b:"Liefde, respect, eerlijkheid en iemand die echt om je geeft."},
+
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wie is leuker? Jij of ik?",b:"Jij natuurlijk. Maar vertel dat vooral niet aan mijn ego."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wie heeft er gelijk?",b:"Jij. Waarschijnlijk. Misschien. Oké, jij. 😂"},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wat gebeurt er als jij boos bent?",b:"Jarno gaat waarschijnlijk eerst heel goed nadenken over wat hij fout heeft gedaan."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wat is mijn grootste zwakte?",b:"Jij."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Kan ik nee zeggen tegen jou?",b:"Technisch gezien wel. Praktisch gezien... nee."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wat is gevaarlijker dan een leeuw?",b:'Kailani die zegt: "We moeten praten." 😭'},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:'Wat gebeurt er wanneer jij "oké" zegt?',b:"Ik vraag me meteen af of het écht oké is."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wie wint een discussie?",b:"Degene die jij vindt dat er gelijk heeft."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Wat is mijn favoriete probleem?",b:"Te veel van jou houden."},
+{c:"Grappige & chaotische kaartjes",e:"😂",f:"Waarom ben ik zo gek op jou?",b:"Omdat normaal doen blijkbaar geen optie was."},
+
+{c:"Flirty",e:"😏",f:"Waarom kijk ik zo graag naar jou?",b:"Omdat mijn ogen blijkbaar ook weten wat mooi is."},
+{c:"Flirty",e:"😏",f:"Wat doe je met mijn concentratie?",b:"Je verpest hem volledig. 😏"},
+{c:"Flirty",e:"😏",f:"Wat is mijn favoriete afleiding?",b:"Jij."},
+{c:"Flirty",e:"😏",f:"Wat gebeurt er als je me aankijkt?",b:"Mijn hersenen vergeten soms even wat ze aan het doen waren."},
+{c:"Flirty",e:"😏",f:"Ben je je ervan bewust hoe mooi je bent?",b:"Waarschijnlijk niet genoeg."},
+{c:"Flirty",e:"😏",f:"Eén kus of honderd?",b:"Waarom kiezen als we er gewoon honderd kunnen doen?"},
+{c:"Flirty",e:"😏",f:"Wat wil ik als ik jou zie?",b:"Dichter bij je komen."},
+{c:"Flirty",e:"😏",f:"Wat is gevaarlijk aantrekkelijk?",b:"Jij wanneer je weet dat je mooi bent."},
+{c:"Flirty",e:"😏",f:"Kan je nóg leuker worden?",b:"Waarschijnlijk wel, en dat is precies het probleem."},
+{c:"Flirty",e:"😏",f:"Wat is mijn favoriete uitzicht?",b:"Jij."},
+
+{c:"Herinneringen & momenten",e:"✨",f:"Wat wil ik nooit vergeten?",b:"De momenten waarop jij me echt gelukkig hebt laten voelen."},
+{c:"Herinneringen & momenten",e:"✨",f:"Welk soort momenten zijn het meest waardevol?",b:"De momenten waarop we gewoon onszelf zijn."},
+{c:"Herinneringen & momenten",e:"✨",f:"Wat maakt een herinnering bijzonder?",b:"Dat jij erin zit."},
+{c:"Herinneringen & momenten",e:"✨",f:"Welke momenten wil ik opnieuw beleven?",b:"Alle momenten waarop we samen ontzettend veel plezier hadden."},
+{c:"Herinneringen & momenten",e:"✨",f:"Wat zou ik opnieuw willen doen?",b:"Alles waar we samen om hebben gelachen."},
+{c:"Herinneringen & momenten",e:"✨",f:"Wat maakt een gewone herinnering speciaal?",b:"Dat ik hem met jou heb meegemaakt."},
+{c:"Herinneringen & momenten",e:"✨",f:"Wat wil ik verzamelen?",b:"Nog veel meer mooie herinneringen met jou."},
+{c:"Herinneringen & momenten",e:"✨",f:"Waar denk ik soms zomaar aan?",b:"Aan kleine momenten met jou die me ineens laten glimlachen."},
+
+{c:"Toekomst & dromen",e:"🌌",f:"Wat hoop ik voor ons?",b:"Dat we nog ontzettend veel mooie momenten mogen meemaken."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat wil ik samen met jou?",b:"Zoveel mogelijk herinneringen maken."},
+{c:"Toekomst & dromen",e:"🌌",f:"Waar droom ik van?",b:"Een toekomst waarin we nog steeds om elkaar kunnen lachen."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat wil ik later kunnen zeggen?",b:'"We hebben samen echt veel meegemaakt."'},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat wil ik blijven doen?",b:"Jou laten merken hoeveel je voor me betekent."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat wil ik nooit vanzelfsprekend vinden?",b:"Jou."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat hoop ik dat altijd blijft?",b:"Dat we elkaar blijven waarderen."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat wil ik samen verzamelen?",b:"Herinneringen, foto's, verhalen en veel te veel inside jokes."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat is een toekomstplan waar ik geen bezwaar tegen heb?",b:"Nog heel veel tijd met jou doorbrengen."},
+{c:"Toekomst & dromen",e:"🌌",f:"Wat zou ik later willen terugkijken?",b:"Op alle momenten waarop we elkaar gelukkig maakten."},
+
+{c:"Diepere kaartjes",e:"💖",f:"Wat betekent echte liefde voor mij?",b:"Er voor elkaar zijn wanneer het makkelijk is én wanneer het moeilijk is."},
+{c:"Diepere kaartjes",e:"💖",f:"Hou ik alleen van je goede kanten?",b:"Nee. Ik hou van jou als geheel."},
+{c:"Diepere kaartjes",e:"💖",f:"Moet je perfect zijn voor mij?",b:"Absoluut niet. Je hoeft bij mij niet perfect te zijn."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat als je een slechte dag hebt?",b:"Dan hou ik nog steeds van je."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat als we het ergens niet over eens zijn?",b:"Dan betekent dat niet dat mijn gevoelens voor jou verdwijnen."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat wil ik dat je bij mij voelt?",b:"Dat je jezelf kunt zijn zonder bang te zijn dat je minder geliefd bent."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat is belangrijker dan perfectie?",b:"Eerlijkheid, vertrouwen en elkaar blijven kiezen."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat wil ik onthouden op moeilijke dagen?",b:"Dat moeilijke momenten niet automatisch betekenen dat mooie dingen verdwijnen."},
+{c:"Diepere kaartjes",e:"💖",f:"Wat wil ik jou nooit laten vergeten?",b:"Dat je geliefd bent."},
+{c:"Diepere kaartjes",e:"💖",f:"Waarom blijf ik om je geven?",b:"Omdat mijn gevoelens voor jou niet afhankelijk zijn van één perfecte dag."},
+
+{c:"Extra lief",e:"🥺",f:"Als je dit kaartje leest...",b:"Dan hoop ik dat je even glimlacht."},
+{c:"Extra lief",e:"🥺",f:"Als je vandaag nog niets liefs hebt gehoord...",b:"Je bent mooi, bijzonder en ontzettend belangrijk voor me."},
+{c:"Extra lief",e:"🥺",f:"Als niemand het vandaag tegen je heeft gezegd...",b:"Ik hou van je. ❤️"},
+{c:"Extra lief",e:"🥺",f:"Als je jezelf vandaag niet mooi vindt...",b:"Dan kijk ik graag even voor je, want ik zie iets heel anders."},
+{c:"Extra lief",e:"🥺",f:"Als je je onzeker voelt...",b:"Vergeet niet dat mijn liefde voor jou niet gebaseerd is op perfectie."},
+{c:"Extra lief",e:"🥺",f:"Als je twijfelt of ik om je geef...",b:"Open dit kaartje opnieuw."},
+{c:"Extra lief",e:"🥺",f:"Waarom nog één laatste kaartje?",b:"Omdat 118 kaartjes blijkbaar nog steeds niet genoeg waren om te vertellen hoeveel je voor me betekent."},
+{c:"Extra lief",e:"🥺",f:"En wat is het belangrijkste van allemaal?",b:"Kailani, ik hou van je. Niet alleen in de goede tijden, maar ook in de slechte tijden. En ik hoop dat je dat nooit vergeet. ❤️"},
+];
+
+const categories = [...new Set(CARDS.map(c=>c.c))];
+const main = document.getElementById('main');
+const filtersEl = document.getElementById('filters');
+const openedCountEl = document.getElementById('openedCount');
+let opened = new Set();
+
+function render(filter){
+  main.innerHTML = '';
+  let num = 1;
+  let currentCat = null;
+  CARDS.forEach((card, idx) => {
+    if(filter && filter !== 'Alles' && card.c !== filter) { num++; return; }
+    if(card.c !== currentCat){
+      currentCat = card.c;
+      const h = document.createElement('h2');
+      h.className = 'cat-heading';
+      h.textContent = card.e + ' ' + card.c;
+      main.appendChild(h);
+      const grid = document.createElement('div');
+      grid.className = 'grid';
+      grid.dataset.cat = card.c;
+      main.appendChild(grid);
+    }
+    const grid = main.lastElementChild;
+    const el = document.createElement('div');
+    el.className = 'card';
+    el.dataset.idx = idx;
+    el.innerHTML = `
+      <div class="card-inner">
+        <div class="card-face front">
+          <span class="card-num">#${idx+1}</span>
+          <p>${card.f}</p>
+          <span class="tap-hint">tik om te openen</span>
+        </div>
+        <div class="card-face back">
+          <span class="card-num">#${idx+1}</span>
+          <p>${card.b}</p>
+        </div>
+      </div>`;
+    el.addEventListener('click', () => {
+      el.classList.toggle('flipped');
+      if(el.classList.contains('flipped')){
+        opened.add(idx);
+        openedCountEl.textContent = opened.size;
+      }
+    });
+    grid.appendChild(el);
+    num++;
+  });
+}
+
+function renderFilters(){
+  const all = ['Alles', ...categories];
+  all.forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'chip' + (cat === 'Alles' ? ' active' : '');
+    btn.textContent = cat === 'Alles' ? 'Alles' : cat;
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      render(cat);
+    });
+    filtersEl.appendChild(btn);
+  });
+}
+
+renderFilters();
+render('Alles');
+
+document.getElementById('flipAllBtn').addEventListener('click', () => {
+  document.querySelectorAll('.card').forEach(el => {
+    el.classList.add('flipped');
+    opened.add(Number(el.dataset.idx));
+  });
+  openedCountEl.textContent = opened.size;
+});
+document.getElementById('resetBtn').addEventListener('click', () => {
+  document.querySelectorAll('.card').forEach(el => el.classList.remove('flipped'));
+});
+document.getElementById('randomBtn').addEventListener('click', () => {
+  const cards = document.querySelectorAll('.card:not(.flipped)');
+  if(cards.length === 0) return;
+  const pick = cards[Math.floor(Math.random() * cards.length)];
+  pick.classList.add('flipped');
+  opened.add(Number(pick.dataset.idx));
+  openedCountEl.textContent = opened.size;
+  pick.scrollIntoView({behavior:'smooth', block:'center'});
+});
+
+// falling hearts ambience
+const heartsWrap = document.getElementById('hearts');
+function spawnHeart(){
+  const h = document.createElement('span');
+  h.className = 'heart';
+  h.textContent = '♥';
+  h.style.left = Math.random()*100 + 'vw';
+  h.style.fontSize = (10 + Math.random()*14) + 'px';
+  h.style.animationDuration = (7 + Math.random()*6) + 's';
+  h.style.opacity = 0.35 + Math.random()*0.4;
+  heartsWrap.appendChild(h);
+  setTimeout(() => h.remove(), 14000);
+}
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(spawnHeart, 900);
+}
+</script>
+</body>
+</html>
